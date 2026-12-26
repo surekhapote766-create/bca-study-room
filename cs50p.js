@@ -173,7 +173,7 @@ window.CS50Lab = (() => {
     const a=b.dataset.labAction, i=Number(b.dataset.week), slug=b.dataset.slug;
     if(a==="run") return run(i);
     if(a==="stop") {stop();output("Stopped.");return;}
-    if(a==="reset") {delete state.drafts[i];save();stop();refresh();return;}
+    if(a==="reset") {delete state.drafts[i];delete state.done["practice-"+i];save();stop();refresh();return;}
     if(a==="hint") state.hints[slug]=Math.min(2,(state.hints[slug]||0)+1);
     if(a==="lesson") {const k="lesson-"+i+"-"+b.dataset.index;state.done[k]=!state.done[k];}
     if(a==="taskdone") state.done["task-"+slug]=!state.done["task-"+slug];
