@@ -25,7 +25,7 @@ window.DeepStudy = (() => {
   function render(subject,week) {
     const key=subject+"-"+week, cards=lessons[key];
     if(!cards) return "";
-    return '<section class="deep-study" data-deep-key="' + esc(key) + '"><header class="deep-head"><p class="eyebrow">DETAILED READING</p><h2>From the basics</h2><p>Read each explanation, work through the example and try the question before opening the answer.</p><div class="deep-progress">' + progress(key) + '</div></header>' +
+    return '<section class="deep-study" data-deep-key="' + esc(key) + '"><header class="deep-head"><p class="eyebrow">PRACTICE SECTION</p><h2>Worked examples and practice</h2><p>Work through each example and try the question before opening the answer. Additional background is included with each topic.</p><div class="deep-progress">' + progress(key) + '</div></header>' +
       cards.map((c,i)=>'<article class="deep-card" id="deep-topic-' + i + '"><p class="section-index">TOPIC ' + (i+1) + ' / ' + cards.length + '</p><h3>' + esc(c[0]) + '</h3><p>' + esc(c[1]) + '</p><div class="example"><strong>Worked example</strong><p>' + esc(c[2]) + '</p></div><p class="deep-mistake"><strong>Common mistake</strong> · ' + esc(c[3]) + '</p><p><strong>Try it</strong> · ' + esc(c[4]) + '</p><details><summary>Show answer</summary><p>' + esc(c[5]) + '</p></details><button type="button" class="button outline deep-mark" data-deep-index="' + i + '" aria-pressed="' + Boolean(read[key+"-"+i]) + '">' + (read[key+"-"+i]?"✓ Read · undo":"Mark topic read") + '</button></article>').join("") + '</section>';
   }
   document.addEventListener?.("click",e=>{

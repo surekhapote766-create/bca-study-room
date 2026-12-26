@@ -104,6 +104,7 @@
       (revision(l) ? ' · OPTIONAL REVISION' : '') + '</p><h1>' + esc(l.title) + '</h1><p>' + esc(l.summary) + '</p></div>' +
       (revision(l) ? '<p class="notice">This is extra revision created from earlier topics. The original lecture for this week was unavailable.</p>' : '') +
       '<div class="idea-map"><span class="eyebrow">IN THIS LESSON</span><ol>' + l.sections.map(x => '<li>' + esc(x[0]) + '</li>').join("") + '</ol></div>' +
+      (window.WeeklyReading ? window.WeeklyReading.render(l.subject,l.week) : "") +
       (window.DeepStudy ? window.DeepStudy.render(l.subject,l.week) : "") +
       '<h2>Quick reference</h2>' + l.sections.map((x,i) => '<section class="lesson-section"><span class="section-index">0' + (i+1) + '</span><h2>' + esc(x[0]) + '</h2><p>' + esc(x[1]) +
       '</p><div class="example"><strong>Worked example</strong><p>' + esc(x[2]) + '</p></div></section>').join("") + resources(l) +
