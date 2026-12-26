@@ -1,0 +1,10 @@
+window.DEEP_FINAL = [
+ "computer-5",
+ "Byte and bit conversion|A byte contains eight bits. To convert bytes into bits, multiply by eight. To convert bits into bytes, divide by eight. State whether a result uses decimal or binary prefixes when working with file sizes.|A 24-byte record contains 24 × 8 = 192 bits. Conversely, 80 bits occupy 10 bytes when packed into whole bytes.|A network rate in bits per second cannot be compared directly with a file size in bytes.|How many bits are in 15 bytes?|15 × 8 = 120 bits.",
+ "problem-3",
+ "Ceiling division|When every item needs space, a partial group still requires another container. Divide into full groups and check the remainder. If it is nonzero, add one to the group count. This reasoning applies to nonnegative counts and positive group sizes.|For 19 items and boxes holding 6, three boxes hold 18. One item remains, so four boxes are needed.|Rounding down loses the leftover item.|How many buses of 40 seats are needed for 81 people?|Three buses, because two carry only 80.",
+ "problem-5",
+ "Case and punctuation|A string comparison depends on the task's definition. If case does not matter, normalize both sides consistently. If punctuation should be ignored, decide which characters qualify before removing them. Preserve the original text if it must be displayed.|For a case-insensitive comparison, lowercasing 'Level' gives 'level'. Compare the normalized characters from both ends.|Removing all punctuation can change meaning when the task requires it.|Does 'Aa' match its reverse after lowercasing?|Yes. Both normalized strings are 'aa'.",
+ "management-2",
+ "Combining perspectives|A manager can use several perspectives for the same problem. A process study can reveal delays, while interviews reveal concerns about workload. Compare evidence from both sources before changing the process.|A packing team reports fatigue. Measure task times and ask about difficult steps, then test an improved layout with safety checks.|A historical framework should not override current evidence.|Why interview workers during a task study?|Their experience can reveal problems that timing alone misses."
+];

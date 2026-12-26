@@ -6,7 +6,10 @@
   <meta name="theme-color" content="#153d39">
   <meta name="description" content="Friendly BCA lessons, examples, practice quizzes and weekly exams.">
   <title>BCA Study Room</title>
+  <script src="settings.js"></script>
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="settings.css">
+  <link rel="stylesheet" href="deep.css">
   <link rel="stylesheet" href="cs50p.css">
   <script defer src="content/core.js"></script>
   <script defer src="content/math.js"></script>
@@ -14,6 +17,16 @@
   <script defer src="content/problem.js"></script>
   <script defer src="content/management.js"></script>
   <script defer src="content/english.js"></script>
+  <script defer src="content/deep-math.js"></script>
+  <script defer src="content/deep-computer.js"></script>
+  <script defer src="content/deep-problem.js"></script>
+  <script defer src="content/deep-management.js"></script>
+  <script defer src="content/deep-english.js"></script>
+  <script defer src="content/deep-foundation-a.js"></script>
+  <script defer src="content/deep-foundation-b.js"></script>
+  <script defer src="content/deep-foundation-c.js"></script>
+  <script defer src="content/deep-final.js"></script>
+  <script defer src="content/deep.js"></script>
   <script defer src="content/cs50p.js"></script>
   <script defer src="content/cs50p-advanced.js"></script>
   <script defer src="content/cs50p-more.js"></script>
@@ -35,6 +48,7 @@
         <a href="#/progress" data-nav="progress">Progress</a>
         <a href="#/cs50p" data-nav="cs50p">Python Lab</a>
       </nav>
+      <button type="button" class="settings-trigger" id="settings-open" aria-haspopup="dialog">Settings</button>
       <form class="search" id="search-form" role="search">
         <label class="sr-only" for="search-input">Search lessons</label>
         <input id="search-input" type="search" placeholder="Search lessons…" autocomplete="off">
@@ -42,6 +56,19 @@
       </form>
     </div>
   </header>
+  <dialog id="settings-dialog" aria-labelledby="settings-title">
+    <form id="settings-form">
+      <h2 id="settings-title">Reading settings</h2>
+      <p>Changes are saved on this device.</p>
+      <label for="theme-choice">Appearance</label>
+      <select id="theme-choice" name="theme"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select>
+      <label for="accent-choice">Accent color</label>
+      <select id="accent-choice" name="accent"><option value="green">Green</option><option value="blue">Blue</option><option value="purple">Purple</option></select>
+      <label for="size-choice">Text size</label>
+      <select id="size-choice" name="size"><option value="normal">Normal</option><option value="large">Large</option><option value="extra">Extra large</option></select>
+      <div class="settings-actions"><button type="button" id="settings-default">Restore defaults</button><button type="button" id="settings-close">Done</button></div>
+    </form>
+  </dialog>
   <main id="main" tabindex="-1"></main>
   <footer class="site-footer"><span>BCA Study Room · Independent study companion</span><span>Progress stays on this device.</span></footer>
   <noscript>This study site needs JavaScript to run lessons and quizzes.</noscript>
