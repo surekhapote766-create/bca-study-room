@@ -22,13 +22,17 @@ Open http://127.0.0.1:8000/ in your browser. You can also use Python 3
 
 No build step or account is needed. Run npm test to validate the lesson data and slide files.
 
-## Open privately with GitHub Codespaces
+## GitHub Pages website
+
+Open https://surekhapote766-create.github.io/bca-study-room/ to study in your browser. The Pages workflow deploys the site automatically when main changes. The website and its authored slide downloads are public. Original LMS files are excluded.
+
+## Optional GitHub Codespaces
 
 From the private repository, select **Code → Codespaces → Create codespace on main**. The site starts automatically. Open port **8000** in the Ports panel if the browser does not open. Keep its visibility **Private**. GitHub requires authentication for private forwarded ports.
 
 Codespaces usage can consume your GitHub allowance or incur charges. Stop the codespace when finished. For a free local alternative, use npm start as described above.
 
-This repository does not deploy to GitHub Pages. Ordinary Pages sites can be publicly accessible even when their repositories are private. Private Pages requires eligible enterprise hosting. The GitHub Actions workflow only tests the site.
+Codespaces is optional for editing or running the site. The Pages site is available without starting a codespace.
 
 ## Optional private LMS library
 
