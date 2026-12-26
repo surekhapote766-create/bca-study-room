@@ -3,7 +3,7 @@ const fs = require("node:fs");
 const path = require("node:path");
 const root = path.resolve(__dirname, "..");
 const types = {".html":"text/html; charset=utf-8",".css":"text/css; charset=utf-8",".js":"text/javascript; charset=utf-8",".pdf":"application/pdf",".pptx":"application/vnd.openxmlformats-officedocument.presentationml.presentation"};
-const allowed = /^(index\.html|styles\.css|app\.js|(?:content|assets|library)\/)/;
+const allowed = /^(?:index\.html|styles\.css|app\.js|cs50p(?:-worker)?\.js|cs50p\.css)$|^(?:content|assets|library)\//;
 http.createServer((req,res) => {
   let name;
   try { name = decodeURIComponent(new URL(req.url, "http://localhost").pathname).replace(/^\/+/, "") || "index.html"; }

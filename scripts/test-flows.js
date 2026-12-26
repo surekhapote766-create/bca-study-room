@@ -17,7 +17,7 @@ const document = {
 };
 const location = {hash:"#/home",hostname:"example.test",search:""};
 const localStorage = storage(), sessionStorage = storage();
-const window = {addEventListener:(name,fn) => handlers[name] = fn, scrollTo:() => {}};
+const window = {addEventListener:(name,fn) => handlers[name] = fn, scrollTo:() => {}, CS50Lab:{stats:()=>({count:0,total:1})}};
 const ctx = vm.createContext({window,document,location,localStorage,sessionStorage,URLSearchParams,console});
 for (const f of ["core","math","computers","problem","management","english"]) {
   vm.runInContext(fs.readFileSync(path.join(root,"content",f + ".js"),"utf8"),ctx);

@@ -58,7 +58,7 @@
     const next = lessons.find(l => state(l).read && !passed(l)) || lessons.find(l => !passed(l)) || lessons[0];
     return '<section class="hero"><div class="hero-copy"><p class="eyebrow light">YOUR BCA LEARNING SPACE</p>' +
       '<h1>Learn one week<br>at a time.</h1><p>Clear lessons, worked examples and quick quizzes. Finish each week with a practice exam.</p>' +
-      '<div class="actions">' + link(route("lesson", next), "Continue learning →", "button primary") + link("#/subjects", "Browse subjects", "button ghost") + '</div></div>' +
+      '<div class="actions">' + link(route("lesson", next), "Continue learning →", "button primary") + link("#/subjects", "Browse subjects", "button ghost") + link("#/cs50p", "Python Lab", "button ghost") + '</div></div>' +
       '<div class="art-wrap">' + heroArt() + '</div></section>' +
       '<div class="overview"><div><strong>' + subjects.length + '</strong><span>Subjects</span></div><div><strong>' + lessons.length + '</strong><span>Weekly study units</span></div><div><strong>' + count + '/' + lessons.length + '</strong><span>Exams passed</span></div>' +
       '<div class="overview-progress">' + progressBar(count, lessons.length) + link("#/progress", "View progress →", "text-link") + '</div></div>' +
@@ -157,6 +157,7 @@
   function progressPage() {
     const count = lessons.filter(passed).length;
     return '<section class="page-head"><p class="eyebrow">YOUR DASHBOARD</p><h1>Study progress</h1><p>Scores are saved in this browser on this device.</p></section>' +
+      '<div class="quiz-panel"><h2>Python Lab</h2>' + progressBar(window.CS50Lab.stats().count,window.CS50Lab.stats().total) + link("#/cs50p","Open Python Lab →","text-link") + '</div>' +
       '<div class="quiz-panel"><h2>' + count + ' of ' + lessons.length + ' exams passed</h2>' + progressBar(count,lessons.length) + '</div>' +
       '<div class="week-list section">' + subjects.map(s => '<article class="week-card"><div class="week-info"><h2>' + esc(s.name) + '</h2>' +
         subjectLessons(s.id).map(l => '<a class="score-row" href="' + route("lesson",l) + '"><span>Week ' + l.week + ' · ' + esc(l.title) +
@@ -175,6 +176,7 @@
     const [page,id,week] = path.split("/");
     let html = "", l = lesson(id,week);
     if (page === "home") html = home();
+    else if (page === "cs50p") html = window.CS50Lab.page(id,week);
     else if (page === "subjects") html = subjectsPage();
     else if (page === "subject" && subject(id)) html = subjectPage(subject(id));
     else if (page === "lesson" && l) html = lessonPage(l);

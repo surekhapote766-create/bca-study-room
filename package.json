@@ -4,6 +4,6 @@
   "private": true,
   "scripts": {
     "start": "node scripts/serve.js",
-    "test": "node scripts/test.js && node scripts/test-flows.js"
+    "test": "node scripts/test.js && node scripts/test-flows.js && node scripts/test-cs50p.js"
   }
 }
