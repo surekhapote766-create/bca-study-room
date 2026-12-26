@@ -22,11 +22,13 @@ Open http://127.0.0.1:8000/ in your browser. You can also use Python 3
 
 No build step or account is needed. Run npm test to validate the lesson data and slide files.
 
-## Publish with GitHub Pages
+## Open privately with GitHub Codespaces
 
-Create a GitHub repository and push this folder as its root. In the repository, open **Settings → Pages → Build and deployment → Source** and choose **GitHub Actions**. Push to the main branch or run **Publish study site** from the Actions tab. The deployment action shows the site URL when it finishes.
+From the private repository, select **Code → Codespaces → Create codespace on main**. The site starts automatically. Open port **8000** in the Ports panel if the browser does not open. Keep its visibility **Private**. GitHub requires authentication for private forwarded ports.
 
-The workflow publishes only the site, content and authored slide files. Check the authored slides and course descriptions before making a repository public. The site does not include private LMS files or credentials.
+Codespaces usage can consume your GitHub allowance or incur charges. Stop the codespace when finished. For a free local alternative, use npm start as described above.
+
+This repository does not deploy to GitHub Pages. Ordinary Pages sites can be publicly accessible even when their repositories are private. Private Pages requires eligible enterprise hosting. The GitHub Actions workflow only tests the site.
 
 ## Optional private LMS library
 

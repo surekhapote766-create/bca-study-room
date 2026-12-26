@@ -1,0 +1,12 @@
+{
+  "name": "Private BCA Study Room",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-22-bookworm",
+  "forwardPorts": [8000],
+  "portsAttributes": {
+    "8000": {
+      "label": "BCA Study Room",
+      "onAutoForward": "openBrowser"
+    }
+  },
+  "postStartCommand": "npm start"
+}
