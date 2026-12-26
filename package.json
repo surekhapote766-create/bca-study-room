@@ -1,0 +1,9 @@
+{
+  "name": "bca-study-room",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "node scripts/test.js && node scripts/test-flows.js"
+  }
+}
