@@ -86,7 +86,7 @@
   }
   function resources(l) {
     const s = subject(l.subject);
-    let files = [];
+    let files = ['<a class="file-link" href="assets/generated/' + l.subject + '-' + l.week + '.pptx" download>Download revision PPTX ↓</a>'];
     if ((l.subject === "math" && l.week >= 2) || (l.subject === "english" && l.week >= 2 && l.week <= 3)) {
       const folder = l.subject === "math" ? "Mathematics" : "Communicative English";
       ["pdf","pptx"].forEach(ext => files.push('<a class="file-link" href="assets/' + encodeURIComponent(folder) + '/Week%20' + l.week + '.' + ext + '" download>Download ' + ext.toUpperCase() + ' slides ↓</a>'));
@@ -102,7 +102,8 @@
     return crumb([["#/subjects","Subjects"],["#/subject/" + s.id,s.name],[null,"Week " + l.week]]) +
       '<div class="lesson-layout"><article class="lesson-body"><div class="page-head"><p class="eyebrow">' + esc(s.name) + ' · WEEK ' + l.week +
       (revision(l) ? ' · OPTIONAL REVISION' : '') + '</p><h1>' + esc(l.title) + '</h1><p>' + esc(l.summary) + '</p></div>' +
-      (revision(l) ? '<p class="notice">This is extra revision created from earlier topics. The original lecture for this week was unavailable.</p>' : '') +
+        '<p><a class="file-link" href="assets/generated/' + l.subject + '-' + l.week + '.pptx" download>Download this week’s revision PPTX ↓</a></p>' +
+        (revision(l) ? '<p class="notice">This is extra revision created from earlier topics. The original lecture for this week was unavailable.</p>' : '') +
       '<div class="idea-map"><span class="eyebrow">IN THIS LESSON</span><ol>' + l.sections.map(x => '<li>' + esc(x[0]) + '</li>').join("") + '</ol></div>' +
       (window.WeeklyReading ? window.WeeklyReading.render(l.subject,l.week) : "") +
       (window.DeepStudy ? window.DeepStudy.render(l.subject,l.week) : "") +

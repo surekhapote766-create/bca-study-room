@@ -16,3 +16,13 @@
 .weekly-reading h2 { margin: 5px 0 8px; }
 .weekly-reading .reading-count { color: var(--muted); font-size: .9rem; }
 .weekly-reading .reading-paragraph { margin-top: 16px; line-height: 1.8; font-size: 1.08rem; max-width: 74ch; }
+.supplement-reading { margin: 22px 0; }
+.supplement-section { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: clamp(18px,3vw,28px); margin: 14px 0; }
+.supplement-section h3 { font-family: Georgia, "Times New Roman", serif; font-size: 1.45rem; margin: 0 0 10px; }
+.supplement-section .reading-paragraph { margin: 14px 0; line-height: 1.8; font-size: 1.08rem; max-width: 74ch; }
+.source-credit { color: var(--muted); font-size: .85rem; border-top: 1px solid var(--line); padding-top: 10px; }
+.source-credit a { text-decoration: underline; }
+.reading-meter { height: 9px; overflow: hidden; border-radius: 8px; background: var(--line); }
+.reading-meter span { display: block; height: 100%; background: var(--green); transition: width .2s; }
+.reading-progress .reading-count { color: var(--muted); font-size: .9rem; margin: 6px 0 14px; }
+.supplement-section button[aria-pressed="true"] { background: var(--mint); color: var(--ink); }
