@@ -5,7 +5,7 @@ const root = path.resolve(__dirname, "..");
 global.window = global;
 for (const file of ["core","math","computers","problem","management","english"]) require(path.join(root,"content",file + ".js"));
 assert.equal(STUDY.subjects.length, 5);
-assert.equal(STUDY.lessons.length, 25);
+assert.equal(STUDY.lessons.length, 30);
 const keys = new Set();
 let questions = 0;
 for (const l of STUDY.lessons) {
@@ -20,10 +20,10 @@ for (const l of STUDY.lessons) {
     assert.equal(new Set(q.slice(1,4)).size, 3, "Duplicate choices " + key);
     questions++;
   }
-  if (l.subject === "math" || (l.subject === "english" && l.week <= 3)) {
+  if ((l.subject === "math" && l.week >= 2) || (l.subject === "english" && l.week >= 2 && l.week <= 3)) {
     const folder = l.subject === "math" ? "Mathematics" : "Communicative English";
     for (const ext of ["pdf","pptx"]) assert(fs.existsSync(path.join(root,"assets",folder,"Week " + l.week + "." + ext)), "Missing slide " + key);
   }
 }
-for (const s of STUDY.subjects) for (let w = 2; w <= 6; w++) assert(keys.has(s.id + "/" + w));
-console.log("Passed: 5 subjects, 25 weekly units, " + questions + " questions and all slide files.");
+for (const s of STUDY.subjects) for (let w = 1; w <= 6; w++) assert(keys.has(s.id + "/" + w));
+console.log("Passed: 5 subjects, " + STUDY.lessons.length + " weekly units, " + questions + " questions and all slide files.");

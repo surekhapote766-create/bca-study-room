@@ -16,7 +16,7 @@ $index = @{}
 foreach ($course in $courses.Keys) {
   $coursePath = Join-Path $sourceRoot $course
   if (-not (Test-Path -LiteralPath $coursePath -PathType Container)) { continue }
-  foreach ($week in 2..6) {
+  foreach ($week in 1..6) {
     $weekPath = Join-Path $coursePath ("Week " + $week)
     if (-not (Test-Path -LiteralPath $weekPath -PathType Container)) { continue }
     $files = Get-ChildItem -LiteralPath $weekPath -File | Where-Object { $_.Extension -in '.pdf', '.pptx' }

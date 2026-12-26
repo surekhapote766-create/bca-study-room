@@ -1,4 +1,20 @@
 registerCourse({id:"management",name:"Principles of Management",short:"Management",course:4134,description:"Explore management ideas through familiar teams and businesses."},[
+[1,"What managers do","Explore management roles, effective habits and the challenge of leading a team.",[
+ ["The purpose of management","Managers coordinate people and resources to reach goals. Planning sets goals, organizing arranges work, leading guides people and controlling checks results against the plan.","A school event leader plans the date, assigns tasks, helps volunteers and checks the budget."],
+ ["Managerial roles","Managers build relationships, share information and make decisions. These roles overlap. A manager may listen to staff, pass on a change and decide how to respond.","A shop manager hears that a delivery is late, tells the team and chooses a temporary stock plan."],
+ ["Effective managers","Good managers communicate clearly, listen, make fair decisions and adapt when plans change. They balance the quality of work with the time and resources available.","A team leader asks why a task is late, removes a blocker and agrees on a realistic new deadline."],
+ ["Art, science and profession","Management uses evidence and tested ideas, which is its scientific side. It also needs judgment and creativity, like an art. Professional conduct includes responsibility and ethical choices.","A manager uses sales figures to compare options, then adapts the plan to the team’s needs."],
+ ["Learning from teams","The Week 1 module uses sports and hotel examples to explore management. Look for shared goals, individual roles, communication and how a leader responds under pressure.","For a sports team, a captain can explain the plan and encourage practice. For a hotel team, a manager can coordinate a busy check-in and give each person a clear role."]
+],[
+ ["Which function sets goals?","Planning","Controlling","Reporting","Planning decides what to achieve."],
+ ["Which function checks results against a plan?","Controlling","Organizing","Leading","Controlling compares actual results with the plan."],
+ ["A manager shares an update with staff. Which role is involved?","Sharing information","Storing equipment","Writing code","Managers communicate information to the team."],
+ ["What helps a manager respond to a late task?","Listen and identify the cause","Ignore the team","Blame someone immediately","Listening helps find the obstacle."],
+ ["Why can management be called a science?","It uses evidence and systematic ideas","It never needs judgment","It has no methods","Managers can use evidence to guide decisions."],
+ ["What is an example of the art of management?","Adapting a plan to the team","Counting stock only","Copying a number","Judgment helps apply ideas in a situation."],
+ ["What does organizing involve?","Arranging tasks and resources","Checking only the final result","Setting a goal only","Organizing assigns work and resources."],
+ ["Which is an ethical management habit?","Treat people fairly","Hide a known mistake","Take credit for others’ work","Fairness supports trust."]
+]],
 [2,"History of management","See how ideas about organizing work developed.",[
  ["Planning and organizing","Managers plan goals, organize resources, lead people and check results. These activities help a team work together.","A café manager plans the morning menu, assigns tasks and checks waiting times."],
  ["Efficiency","Early management approaches studied tasks and structure. Scientific management focused on studying work methods; administrative approaches examined managing the whole organization.","A workshop times repeated steps to find a safer, more efficient arrangement."],

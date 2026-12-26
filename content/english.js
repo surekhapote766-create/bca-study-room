@@ -1,4 +1,20 @@
 registerCourse({id:"english",name:"Communicative English",short:"English",course:4138,description:"Practice professional messages, calls and speaking."},[
+[1,"Netiquette in online classes","Learn how to communicate respectfully in digital spaces and virtual classrooms.",[
+ ["What netiquette means","Netiquette means good manners when communicating online. Messages can lose facial expressions and tone, so use clear, respectful words. Think before posting and reread your message.","Instead of writing “You are wrong!”, try “I understand it differently. Could we check the example?”"],
+ ["Virtual classroom habits","Join on time, use a name your teacher recognizes and mute your microphone when you are not speaking. Raise your hand or use the chat as the teacher requests.","If background noise starts, mute yourself. When you have a question, raise your hand and wait for a turn."],
+ ["Write clearly in chat","Keep messages relevant and easy to read. Avoid typing entire messages in capitals, which can sound like shouting. Use a short greeting and explain your question.","Write “Could you explain the second step again, please?” rather than sending many unrelated messages."],
+ ["Respect privacy and boundaries","Ask before sharing someone’s screenshot, message or recording. Follow class rules about recording and sharing materials. Keep personal details out of public chats.","If a classmate shares a private message, ask permission before forwarding it."],
+ ["Handle disagreement kindly","Focus on the idea, listen to the reply and explain your reason. If a conversation becomes heated, pause and ask the teacher for help when needed.","Say “My answer is 12 because I multiplied first. Can we compare our steps?”"]
+],[
+ ["What does netiquette mean?","Good manners online","A computer password","A video format","Netiquette guides respectful online communication."],
+ ["What should you do when not speaking in a live class?","Mute your microphone","Play music aloud","Interrupt the speaker","Muting reduces background noise."],
+ ["What can ALL CAPITALS sound like?","Shouting","A silent pause","A greeting","All capitals can feel like shouting."],
+ ["How should you ask a question in class?","Use the agreed hand or chat feature","Interrupt repeatedly","Send unrelated messages","Following class rules lets others speak."],
+ ["Before sharing a classmate’s screenshot, what should you do?","Ask permission","Post it publicly","Remove the class rules","Permission respects privacy."],
+ ["Which reply is respectful?","Could we compare our answers?","That is stupid","You never listen","A courteous question invites discussion."],
+ ["Why reread a chat message?","To check clarity and tone","To make it longer","To avoid the topic","Written messages can be misunderstood."],
+ ["What should you do if a discussion becomes heated?","Pause and respond calmly","Send more angry messages","Share private details","A pause can help keep the conversation respectful."]
+]],
 [2,"Professional email","Write clear messages that help a reader take action.",[
  ["Purpose and subject","A useful subject names the topic and requested action. Put the purpose near the beginning of the message.","Instead of 'Important', write 'Review project outline by Friday'."],
  ["Recipients","To is for people expected to act. Cc informs others. Bcc can hide recipient addresses from other recipients when appropriate.","Send a review request to the reviewer and copy a teammate who only needs to know."],

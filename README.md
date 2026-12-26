@@ -4,8 +4,9 @@ A lightweight, responsive study site for five BCA subjects. Each week has plain-
 
 ## What is included
 
-- Weeks 2–6 for Mathematics, Computer Essentials, Problem Solving and Algorithmic Thinking, Principles of Management, and Communicative English.
-- 25 study units, with explanations, examples and question banks.
+- Weeks 1–6 for Mathematics, Computer Essentials, Problem Solving and Algorithmic Thinking, Principles of Management, and Communicative English.
+- 30 study units, with explanations, examples and question banks.
+- Week 1 lessons cover the topics listed in the corresponding LMS modules using original explanations and practice questions.
 - Downloadable original study slides in PDF and PPTX for Mathematics weeks 2–6 and English weeks 2–3.
 - English weeks 4–6 and Computer Essentials week 6 are clearly marked optional revision units because the corresponding lecture materials were unavailable. They are independent practice, not summaries of those lectures.
 - Links to the relevant Amrita LMS courses. Access to the LMS requires your own login.
@@ -28,7 +29,7 @@ Open https://surekhapote766-create.github.io/bca-study-room/ to study in your br
 
 ## Optional GitHub Codespaces
 
-From the private repository, select **Code → Codespaces → Create codespace on main**. The site starts automatically. Open port **8000** in the Ports panel if the browser does not open. Keep its visibility **Private**. GitHub requires authentication for private forwarded ports.
+From the repository, select **Code → Codespaces → Create codespace on main**. The site starts automatically. Open port **8000** in the Ports panel if the browser does not open. Keep its visibility **Private**. GitHub requires authentication for private forwarded ports.
 
 Codespaces usage can consume your GitHub allowance or incur charges. Stop the codespace when finished. For a free local alternative, use npm start as described above.
 
@@ -40,7 +41,7 @@ If you have permission to use the downloaded LMS files, import them locally from
 
     .\scripts\import-local-library.ps1 -Source "C:\path\to\outputs"
 
-Then open http://127.0.0.1:8000/?library=1 . PDF and PPTX files found under each subject's Week 2–6 folders appear alongside the corresponding lessons. The generated library folder is ignored by Git and excluded from the Pages deployment. Keep it private and do not upload restricted course files to a public repository.
+Then open http://127.0.0.1:8000/?library=1 . PDF and PPTX files found under each subject's Week 1–6 folders appear alongside the corresponding lessons. The generated library folder is ignored by Git and excluded from the Pages deployment. Keep it private and do not upload restricted course files to a public repository.
 
 ## Study flow
 

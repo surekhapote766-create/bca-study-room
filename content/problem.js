@@ -1,4 +1,20 @@
 registerCourse({id:"problem",name:"Problem Solving and Algorithmic Thinking",short:"Problem Solving",course:4141,description:"Break problems into steps and practice Python with strings and lists."},[
+[1,"From problems to Python","Learn what programs do and turn a simple problem into clear steps.",[
+ ["Computers and programs","A computer follows instructions. A program is a set of instructions written in a programming language. Python is a language that can express calculations and decisions.","A program can take two prices, add them and display the total."],
+ ["Understand the problem","Identify the input, the required output and any rules. Break a large task into smaller parts. Check a simple case before writing code.","For a rectangle, the inputs are length and width. The output is area. Multiply length by width."],
+ ["Write an algorithm","An algorithm is a clear sequence of steps for solving a problem. Write the steps in ordinary words or pseudocode. Test them with an example and an edge case.","To find the larger of 4 and 9, compare them, choose 9 and return it. If both are equal, either value is the maximum."],
+ ["Translate to Python","A program expresses the algorithm in code. Use = to assign a value and print() to display it. Parentheses group calculations.","For length = 4 and width = 3, area = length * width gives 12. print(area) displays 12."],
+ ["Run, check and fix","Run code in a Python interpreter or notebook. A syntax error means the code cannot be read. A logic error can produce the wrong answer even if the code runs. Test expected results.","If a program adds 4 + 3 for area, it prints 7. Change + to * and check that the result is 12."]
+],[
+ ["What is an algorithm?","A sequence of steps","A computer screen","A file extension","An algorithm describes how to solve a task."],
+ ["What is the output of a rectangle-area task?","The area","The length alone","The unit name alone","The required result is the area."],
+ ["Which Python function displays a value?","print()","displayed=","output:","print() writes a value to the output."],
+ ["What does x = 5 do?","Assigns 5 to x","Tests whether x equals 5","Adds 5 to x","A single equals sign assigns a value."],
+ ["What is 4 * 3 in Python?","12","7","43","The asterisk means multiplication."],
+ ["Code runs but gives the wrong answer. What might be wrong?","The logic","The screen size","The file colour","A logic error changes the result."],
+ ["What should you identify before coding?","Inputs and desired output","Only the font","Only the file name","The task defines what the code needs to do."],
+ ["What is a good way to test an algorithm?","Trace it with small examples","Skip checking results","Change every step at once","Small examples reveal mistakes."]
+]],
 [2,"Python expressions and errors","Read expressions, choose valid names and fix syntax errors.",[
  ["Names and values","A variable is a name for a value. Python names can contain letters, digits and underscores, but cannot start with a digit or be a keyword.","score_1 = 8 is valid. 1score = 8 is not a valid assignment."],
  ["Operator order","Python evaluates parentheses and powers before multiplication and addition. Comparisons produce True or False.","2 + 3 * 4 gives 14. (2 + 3) * 4 gives 20."],

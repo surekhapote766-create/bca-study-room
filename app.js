@@ -62,7 +62,7 @@
       '<div class="art-wrap">' + heroArt() + '</div></section>' +
       '<div class="overview"><div><strong>' + subjects.length + '</strong><span>Subjects</span></div><div><strong>' + lessons.length + '</strong><span>Weekly study units</span></div><div><strong>' + count + '/' + lessons.length + '</strong><span>Exams passed</span></div>' +
       '<div class="overview-progress">' + progressBar(count, lessons.length) + link("#/progress", "View progress →", "text-link") + '</div></div>' +
-      '<section class="section"><div class="section-heading"><div><p class="eyebrow">YOUR COURSES</p><h2>Pick a subject</h2></div><span class="muted">Weeks 2–6</span></div>' + subjectGrid() + '</section>';
+      '<section class="section"><div class="section-heading"><div><p class="eyebrow">YOUR COURSES</p><h2>Pick a subject</h2></div><span class="muted">Weeks 1–6</span></div>' + subjectGrid() + '</section>';
   }
   function subjectGrid() {
     return '<div class="subject-grid">' + subjects.map(s => {
@@ -87,7 +87,7 @@
   function resources(l) {
     const s = subject(l.subject);
     let files = [];
-    if (l.subject === "math" || (l.subject === "english" && l.week <= 3)) {
+    if ((l.subject === "math" && l.week >= 2) || (l.subject === "english" && l.week >= 2 && l.week <= 3)) {
       const folder = l.subject === "math" ? "Mathematics" : "Communicative English";
       ["pdf","pptx"].forEach(ext => files.push('<a class="file-link" href="assets/' + encodeURIComponent(folder) + '/Week%20' + l.week + '.' + ext + '" download>Download ' + ext.toUpperCase() + ' slides ↓</a>'));
     }

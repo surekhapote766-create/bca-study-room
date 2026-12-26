@@ -1,4 +1,20 @@
 registerCourse({id:"computer",name:"Computer Essentials",short:"Computer Essentials",course:4140,description:"Understand processors, storage, operating systems and binary numbers."},[
+[1,"Computer history and hardware","Explore how computers developed and how their main parts work together.",[
+ ["How computers developed","Early computers used large electrical components such as vacuum tubes. Transistors made circuits smaller and more reliable. Integrated circuits put many components on a chip, and microprocessors put CPU functions on a chip.","A room-sized early computer could do calculations that a small modern device can perform much faster."],
+ ["Input, processing and output","Input devices send data into a computer. The CPU follows instructions to process it. Output devices present results. Storage keeps data for later.","When you type a name, the keyboard sends input, the CPU processes the program instructions and the screen shows the name."],
+ ["Memory types","RAM holds programs and data currently in use. It normally loses its contents when power is off. ROM or firmware storage holds important startup instructions. Cache keeps frequently needed data close to the CPU.","Opening a browser uses RAM. Turning off the computer clears that working memory, but saved files remain in storage."],
+ ["Secondary storage","HDDs store data on rotating magnetic platters. SSDs use flash memory and have no moving read heads. USB drives and optical discs are other ways to keep or move files.","An SSD can start an application quickly because it can access data without moving a mechanical head."],
+ ["Choose the right part","A computer needs memory for active work and storage for saved files. More RAM can help when many apps run at once. More storage gives room for more files.","If your drive has free space but many open apps make the computer slow, RAM may be the limiting resource."]
+],[
+ ["Which component executes program instructions?","CPU","Keyboard","Monitor","The CPU processes instructions."],
+ ["Which is an input device?","Keyboard","Monitor","Speaker","A keyboard sends data into the computer."],
+ ["Which memory normally loses data when power is off?","RAM","SSD","HDD","RAM is volatile."],
+ ["What did transistors help improve?","Circuit size and reliability","Screen brightness only","Internet speed alone","Transistors replaced larger, less reliable components."],
+ ["Which storage device has rotating platters?","HDD","SSD","RAM","An HDD uses moving magnetic platters."],
+ ["What does cache help do?","Keep frequently needed data close to the CPU","Store printed pages","Display images","Cache reduces the time to access useful data."],
+ ["Which device provides visual output?","Monitor","Mouse","Microphone","A monitor displays information."],
+ ["Where is a saved file usually kept after shutdown?","Secondary storage","RAM only","CPU registers only","Storage retains files without power."]
+]],
 [2,"Processors and storage","Meet the parts that run instructions and keep data.",[
  ["Inside a processor","A processor executes instructions. The arithmetic logic unit performs calculations and logical tests. Registers hold very small pieces of working data.","To add 3 and 5, the processor can load values into registers, add them and store the result."],
  ["Memory hierarchy","Registers and cache are fast and small. RAM holds active work. Secondary storage keeps files after power is off.","An open document uses RAM. Saving it writes a copy to storage."],

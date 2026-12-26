@@ -1,4 +1,20 @@
 registerCourse({id:"math",name:"Foundations of Applied Mathematics I",short:"Mathematics",course:4139,description:"Models, spreadsheets and data explained with numbers and pictures."},[
+[1,"Mathematics in real life","See how mathematics describes movement, change and everyday decisions.",[
+ ["The course roadmap","Applied mathematics uses numbers, symbols and graphs to explain real situations. This course moves from models and computational tools to data, functions and equations. Start by naming the quantities and their units.","A bus travels 120 km in 2 hours. Its average speed is distance ÷ time = 60 km/h."],
+ ["Variables and relationships","A variable is a name for a quantity that can change. An equation shows how quantities are related. Decide which values you know and which value you want to find.","If a notebook costs ₹30, the cost of n notebooks is C = 30n. For n = 4, C = ₹120."],
+ ["Motion and rates","A rate compares two quantities with different units. Speed measures distance per unit of time. Acceleration measures how quickly velocity changes.","A bicycle goes from 2 m/s to 8 m/s in 3 seconds. Its average acceleration is (8 − 2) ÷ 3 = 2 m/s²."],
+ ["Graphs tell a story","A graph places an input on the horizontal axis and an output on the vertical axis. A straight rising line can show a constant rate of change.","For distance d = 5t, points at t = 0, 1 and 2 seconds are (0,0), (1,5) and (2,10)."],
+ ["Check a model","A model simplifies reality. Check units, test a small input and compare the answer with the situation. Real travel may include stops even when a simple model assumes constant speed.","A model predicts 30 km in 30 minutes at 60 km/h. If the bus stops, the actual distance can be smaller."]
+],[
+ ["What is the average speed for 120 km in 2 hours?","60 km/h","240 km/h","118 km/h","Divide distance by time."],
+ ["If C = 30n, what is C for n = 4?","₹120","₹34","₹26","Multiply 30 by 4."],
+ ["What does a variable represent?","A quantity that can change","A fixed unit only","A graph title","Variables stand for quantities."],
+ ["Velocity changes from 2 to 8 m/s in 3 s. What is average acceleration?","2 m/s²","6 m/s²","10 m/s²","Subtract the velocities and divide by 3."],
+ ["Which axis usually holds the input?","Horizontal","Vertical","Neither","The input usually goes on the horizontal axis."],
+ ["For d = 5t, what is d at t = 2?","10","7","2.5","Substitute 2 for t."],
+ ["Why check units?","To make the calculation meaningful","To make every result larger","To remove the need for a rule","Units show what a number measures."],
+ ["What should you do after predicting with a model?","Compare with observations","Assume it is always exact","Ignore the assumptions","Real situations can differ from the model."]
+]],
 [2,"Mathematical models","Turn a real situation into a rule you can test.",[
  ["Inputs and outputs","A model describes a situation using selected quantities. Inputs go into a rule and outputs come out. Choose units before calculating.","A box is 4 cm long, 3 cm wide and 2 cm high. Its volume is 4 × 3 × 2 = 24 cm³."],
  ["Growth has limits","A logistic model describes growth that slows as a population approaches a limit called carrying capacity. The limit is a model assumption.","A pond can support about 100 fish in a simple model. Starting at 20, the population can grow quickly and then level off."],

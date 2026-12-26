@@ -45,7 +45,7 @@ for (const mode of ["practice","exam"]) {
   const storageKey = "bca-quiz-v1-" + mode + "-math/2";
   for (let i = 0; i < (mode === "exam" ? 5 : 3); i++) {
     const a = JSON.parse(sessionStorage.getItem(storageKey));
-    const q = window.STUDY.lessons[0].questions[a.order[i]];
+    const q = window.STUDY.lessons.find(l => l.subject === "math" && l.week === 2).questions[a.order[i]];
     handlers.change({target:{name:"answer",value:String(a.options[i].indexOf(q[1]))}});
     if (mode === "practice") { click("check"); assert.match(main.innerHTML,/Correct!/); }
     click("next");
@@ -53,7 +53,7 @@ for (const mode of ["practice","exam"]) {
   assert.match(main.innerHTML,/correct/);
 }
 navigate("#/progress");
-assert.match(main.innerHTML,/1 of 25 exams passed/);
+assert.match(main.innerHTML,/1 of 30 exams passed/);
 assert.equal(JSON.parse(localStorage.getItem("bca-study-progress-v1"))["math/2"].exam,100);
 navigate("#/search?q=Python");
 assert.match(main.innerHTML,/Search results/);
